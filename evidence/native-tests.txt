@@ -1,0 +1,48 @@
+test_aggregate_fail (test_audit.AuditTest.test_aggregate_fail) ... ok
+test_aggregate_review (test_audit.AuditTest.test_aggregate_review) ... ok
+test_bad_id (test_audit.AuditTest.test_bad_id) ... ok
+test_bad_weight_size (test_audit.AuditTest.test_bad_weight_size) ... ok
+test_basis_bound (test_audit.AuditTest.test_basis_bound) ... ok
+test_basis_dimension_mismatch (test_audit.AuditTest.test_basis_dimension_mismatch) ... ok
+test_bool_basis_count (test_audit.AuditTest.test_bool_basis_count) ... ok
+test_bool_version (test_audit.AuditTest.test_bool_version) ... ok
+test_changed_during_read (test_audit.AuditTest.test_changed_during_read) ... ok
+test_changed_pre_open (test_audit.AuditTest.test_changed_pre_open) ... ok
+test_claim_contradiction (test_audit.AuditTest.test_claim_contradiction) ... ok
+test_claim_dimension_mismatch (test_audit.AuditTest.test_claim_dimension_mismatch) ... ok
+test_claim_object_null (test_audit.AuditTest.test_claim_object_null) ... ok
+test_claims_canonical_equality (test_audit.AuditTest.test_claims_canonical_equality) ... ok
+test_coordinate_without_basis (test_audit.AuditTest.test_coordinate_without_basis) ... ok
+test_deep_json (test_audit.AuditTest.test_deep_json) ... ok
+test_duplicate_ids (test_audit.AuditTest.test_duplicate_ids) ... ok
+test_duplicate_keys (test_audit.AuditTest.test_duplicate_keys) ... ok
+test_empty_samples (test_audit.AuditTest.test_empty_samples) ... ok
+test_exact_decimals (test_audit.AuditTest.test_exact_decimals) ... ok
+test_fail_higher_priority (test_audit.AuditTest.test_fail_higher_priority) ... ok
+test_invalid_utf8 (test_audit.AuditTest.test_invalid_utf8) ... ok
+test_known_partition_failure_correct_claim (test_audit.AuditTest.test_known_partition_failure_correct_claim) ... ok
+test_linear_claim_without_basis (test_audit.AuditTest.test_linear_claim_without_basis) ... ok
+test_linear_failure_independent (test_audit.AuditTest.test_linear_failure_independent) ... ok
+test_missing_claims (test_audit.AuditTest.test_missing_claims) ... ok
+test_missing_required_coordinate (test_audit.AuditTest.test_missing_required_coordinate) ... ok
+test_nonstandard_float_nan (test_audit.AuditTest.test_nonstandard_float_nan) ... ok
+test_oversize (test_audit.AuditTest.test_oversize) ... ok
+test_pass_claim_wrong_type (test_audit.AuditTest.test_pass_claim_wrong_type) ... ok
+test_pass_coordinates (test_audit.AuditTest.test_pass_coordinates) ... ok
+test_pass_without_coordinate (test_audit.AuditTest.test_pass_without_coordinate) ... ok
+test_rational_not_approximate (test_audit.AuditTest.test_rational_not_approximate) ... ok
+test_replaced_path_after_read (test_audit.AuditTest.test_replaced_path_after_read) ... ok
+test_sample_bound (test_audit.AuditTest.test_sample_bound) ... ok
+test_sample_dimension_mismatch (test_audit.AuditTest.test_sample_dimension_mismatch) ... ok
+test_seeded_exact_oracle (test_audit.AuditTest.test_seeded_exact_oracle) ... ok
+test_signed_weights (test_audit.AuditTest.test_signed_weights) ... ok
+test_symlink_fifo_directory (test_audit.AuditTest.test_symlink_fifo_directory) ... ok
+test_total_weight_bound (test_audit.AuditTest.test_total_weight_bound) ... ok
+test_unknown_field (test_audit.AuditTest.test_unknown_field) ... ok
+test_weight_bad_lexical_forms (test_audit.AuditTest.test_weight_bad_lexical_forms) ... ok
+test_weight_bad_numeric_types (test_audit.AuditTest.test_weight_bad_numeric_types) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests
+
+OK

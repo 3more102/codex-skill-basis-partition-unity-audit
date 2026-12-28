@@ -1,0 +1,12 @@
+{
+  "arithmetic": "Exact Python Fraction independently computed signed-weight sums and coordinate reproduction, claims and statuses",
+  "cases": 240,
+  "inputs_unchanged": true,
+  "live_agent_tested": false,
+  "repeated": 240,
+  "status_counts": {
+    "FAIL": 160,
+    "PASS": 40,
+    "REVIEW": 40
+  }
+}

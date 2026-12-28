@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "basis_count": 2,
+  "samples": [
+    {
+      "id": "s",
+      "weights": [
+        "1/2",
+        "0.5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "basis_count": 2,
+  "samples": [
+    {
+      "id": "s",
+      "weights": [
+        "1/3",
+        "1/3"
+      ],
+      "claims": {
+        "sum": "1",
+        "partition_pass": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "basis_count": 2,
+  "samples": [
+    {
+      "id": "s",
+      "weights": [
+        "1/2",
+        "0.5"
+      ],
+      "claims": {
+        "sum": "1",
+        "partition_pass": true,
+        "reproduced_coordinate": [
+          "0.5"
+        ],
+        "linear_pass": true
+      },
+      "coordinate": [
+        "1/2"
+      ]
+    }
+  ],
+  "basis_coordinates": [
+    [
+      "0"
+    ],
+    [
+      "1"
+    ]
+  ]
+}
